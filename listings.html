@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dwayne Real Estate - Listings</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/homepage.css"> <!-- Reusing navbar/footer styles -->
+    <link rel="stylesheet" href="css/listings.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo"><a href="index.html">Dwayne Real Estate</a></div>
+            <nav>
+                <ul>
+                    <li><a href="login-register.html">Login</a></li>
+                    <li><a href="login-register.html" class="btn btn-primary">Sign Up</a></li>
+                    <li>
+                        <button id="theme-toggle" class="btn btn-secondary">Toggle Theme</button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="listings-page-content container">
+        <aside class="filter-sidebar">
+            <h2>Filters</h2>
+            <div class="filter-group">
+                <label for="estate-filter">Estate Name</label>
+                <select id="estate-filter">
+                    <option value="all">All Estates</option>
+                    <option value="Banana Island Estate">Banana Island Estate</option>
+                    <option value="Parkview Estate">Parkview Estate</option>
+                    <option value="Eko Atlantic">Eko Atlantic</option>
+                    <option value="Lekki Gardens">Lekki Gardens</option>
+                    <option value="Osapa London">Osapa London</option>
+                    <option value="Chevron Estate">Chevron Estate</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="type-filter">Rent/Sale</label>
+                <select id="type-filter">
+                    <option value="all">All</option>
+                    <option value="rent">For Rent</option>
+                    <option value="sale">For Sale</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="price-range">Price Range</label>
+                <input type="range" id="price-range" min="0" max="500000000" value="500000000">
+                <span id="price-display">₦500,000,000</span>
+            </div>
+            <div class="filter-group">
+                <label for="rooms-filter">Room Count</label>
+                <input type="number" id="rooms-filter" min="1" value="1">
+            </div>
+            <button class="btn btn-primary apply-filters">Apply Filters</button>
+        </aside>
+
+        <section class="property-listings">
+            <h1>All Properties</h1>
+            <div class="property-grid" id="listings-grid">
+                <!-- Property listings will be loaded here by JavaScript -->
+            </div>
+            <div class="no-results" style="display: none;">
+                <p>No properties found matching your criteria.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Dwayne Real Estate</h3>
+                </div>
+                <div class="footer-socials">
+                    <a href="#"><img src="images/facebook.svg" alt="Facebook"></a>
+                    <a href="#"><img src="images/twitter.svg" alt="Twitter"></a>
+                    <a href="#"><img src="images/instagram.svg" alt="Instagram"></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2023 Dwayne Real Estate. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/listings.js"></script>
+</body>
+</html>
+

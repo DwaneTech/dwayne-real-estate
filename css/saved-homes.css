@@ -1,0 +1,93 @@
+/* Saved Homes Page Specific Styles */
+
+.saved-homes-page-content {
+    padding: var(--padding-lg) 0;
+    min-height: 70vh;
+}
+
+.saved-homes-section h1 {
+    color: var(--text-color);
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.saved-homes-section .property-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--text-light);
+}
+
+.empty-state h2 {
+    color: var(--text-color);
+    font-size: 2em;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.empty-state p {
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+/* Remove Button for Saved Properties */
+.property-card .remove-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: rgba(255, 68, 68, 0.9);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color var(--transition-speed), transform var(--transition-speed);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.property-card .remove-btn:hover {
+    background-color: rgba(255, 68, 68, 1);
+    transform: scale(1.1);
+}
+
+/* Responsive Design for Saved Homes Page */
+@media (max-width: 768px) {
+    .saved-homes-section h1 {
+        font-size: 2em;
+    }
+
+    .saved-homes-section .property-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .empty-state {
+        padding: 40px 20px;
+    }
+
+    .empty-state h2 {
+        font-size: 1.5em;
+    }
+}
+
+@media (max-width: 480px) {
+    .saved-homes-page-content {
+        padding: var(--padding-md) 0;
+    }
+
+    .saved-homes-section h1 {
+        font-size: 1.8em;
+    }
+}
+

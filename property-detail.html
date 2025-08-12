@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dwayne Real Estate - Property Detail</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/homepage.css"> <!-- Reusing navbar/footer styles -->
+    <link rel="stylesheet" href="css/property-detail.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo"><a href="index.html">Dwayne Real Estate</a></div>
+            <nav>
+                <ul>
+                    <li><a href="login-register.html">Login</a></li>
+                    <li><a href="login-register.html" class="btn btn-primary">Sign Up</a></li>
+                    <li>
+                        <button id="theme-toggle" class="btn btn-secondary">Toggle Theme</button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="property-detail-page-content container">
+        <section class="property-hero">
+            <div class="image-carousel">
+                <div class="carousel-inner" id="carousel-inner">
+                    <!-- Images will be loaded here by JavaScript -->
+                </div>
+                <button class="carousel-btn prev" id="carousel-prev">&#10094;</button>
+                <button class="carousel-btn next" id="carousel-next">&#10095;</button>
+            </div>
+            <div class="property-overview">
+                <h1 id="property-estate"></h1>
+                <p class="property-location" id="property-location"></p>
+                <p class="property-price" id="property-price"></p>
+                <div class="property-info-details">
+                    <span>🏠 <span id="property-rooms"></span> Rooms</span>
+                    <span>📐 <span id="property-size"></span></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="property-details-section">
+            <div class="details-column">
+                <h2>Amenities</h2>
+                <ul class="amenities-list" id="amenities-list">
+                    <!-- Amenities will be loaded here by JavaScript -->
+                </ul>
+
+                <h2>Legal Documents</h2>
+                <div class="legal-documents" id="legal-documents">
+                    <!-- Legal documents will be loaded here by JavaScript -->
+                </div>
+            </div>
+
+            <div class="contact-column">
+                <h2>Contact Agent</h2>
+                <div class="chat-ui">
+                    <div class="chat-messages" id="chat-messages">
+                        <div class="message agent">Hello! How can I help you with this property?</div>
+                    </div>
+                    <div class="chat-input">
+                        <input type="text" id="chat-text-input" placeholder="Type your message...">
+                        <button id="chat-send-btn" class="btn btn-primary">Send</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="similar-homes-section">
+            <h2>Similar Homes You Might Like</h2>
+            <div class="property-grid" id="similar-homes-grid">
+                <!-- Similar homes will be loaded here by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Dwayne Real Estate</h3>
+                </div>
+                <div class="footer-socials">
+                    <a href="#"><img src="images/facebook.svg" alt="Facebook"></a>
+                    <a href="#"><img src="images/twitter.svg" alt="Twitter"></a>
+                    <a href="#"><img src="images/instagram.svg" alt="Instagram"></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2023 Dwayne Real Estate. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/property-detail.js"></script>
+</body>
+</html>
+

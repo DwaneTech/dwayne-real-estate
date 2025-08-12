@@ -1,0 +1,259 @@
+/* Listings Page Specific Styles */
+
+.listings-page-content {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 40px;
+    padding: var(--padding-lg) 0;
+    min-height: 70vh;
+}
+
+/* Filter Sidebar */
+.filter-sidebar {
+    background-color: var(--card-background);
+    border-radius: var(--border-radius);
+    padding: 30px;
+    box-shadow: 0 8px 20px var(--shadow-color);
+    height: fit-content;
+    position: sticky;
+    top: 120px;
+}
+
+.filter-sidebar h2 {
+    color: var(--text-color);
+    font-size: 1.5em;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.filter-group {
+    margin-bottom: 25px;
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text-light);
+    font-weight: 500;
+}
+
+.filter-group select,
+.filter-group input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: 'Outfit', sans-serif;
+    transition: border-color var(--transition-speed);
+}
+
+.filter-group select:focus,
+.filter-group input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.filter-group input[type="range"] {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#price-display {
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 1.1em;
+}
+
+.apply-filters {
+    width: 100%;
+    padding: 12px;
+    font-weight: 500;
+}
+
+/* Property Listings */
+.property-listings h1 {
+    color: var(--text-color);
+    font-size: 2.2em;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.property-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+.property-card {
+    background-color: var(--card-background);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: 0 8px 20px var(--shadow-color);
+    transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+    position: relative;
+}
+
+.property-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px var(--shadow-color);
+}
+
+.property-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform var(--transition-speed);
+}
+
+.property-card:hover img {
+    transform: scale(1.05);
+}
+
+.property-card-content {
+    padding: 25px;
+}
+
+.property-location {
+    color: var(--text-light);
+    font-size: 0.9em;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.property-location::before {
+    content: "📍";
+}
+
+.property-estate {
+    font-size: 1.3em;
+    color: var(--text-color);
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.property-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.property-info {
+    display: flex;
+    gap: 15px;
+    font-size: 0.9em;
+    color: var(--text-light);
+}
+
+.property-info span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.property-price {
+    font-size: 1.4em;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.property-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.view-details-btn {
+    flex: 1;
+    padding: 10px;
+    font-weight: 500;
+}
+
+.save-btn {
+    padding: 10px 15px;
+    background-color: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+.save-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--card-background);
+}
+
+.save-btn.saved {
+    background-color: var(--primary-color);
+    color: var(--card-background);
+}
+
+/* No Results */
+.no-results {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--text-light);
+}
+
+.no-results p {
+    font-size: 1.2em;
+}
+
+/* Responsive Design for Listings Page */
+@media (max-width: 1024px) {
+    .listings-page-content {
+        grid-template-columns: 250px 1fr;
+        gap: 30px;
+    }
+
+    .filter-sidebar {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .listings-page-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .filter-sidebar {
+        position: static;
+        order: 2;
+    }
+
+    .property-listings {
+        order: 1;
+    }
+
+    .property-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .property-actions {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .listings-page-content {
+        padding: var(--padding-md) 0;
+    }
+
+    .filter-sidebar {
+        padding: 20px;
+    }
+
+    .property-card-content {
+        padding: 20px;
+    }
+
+    .property-listings h1 {
+        font-size: 1.8em;
+    }
+}
+

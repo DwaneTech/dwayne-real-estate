@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dwayne Real Estate - Homepage</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/homepage.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo"><a href="index.html">Dwayne Real Estate</a></div>
+            <nav>
+                <ul>
+                    <li><a href="login-register.html">Login</a></li>
+                    <li><a href="login-register.html" class="btn btn-primary">Sign Up</a></li>
+                    <li>
+                        <button id="theme-toggle" class="btn btn-secondary">Toggle Theme</button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Find A House That Suits You</h1>
+                <p>Want to find a home? We are ready to help you find one that suits your lifestyle and needs</p>
+                <a href="#" class="btn btn-primary">Get Started</a>
+            </div>
+            <div class="hero-image-container">
+                <img src="images/hero-background.jpg" alt="Modern Building" class="hero-image">
+            </div>
+        </div>
+    </section>
+
+    <section class="search-bar-section">
+        <div class="container">
+            <div class="search-bar-wrapper card">
+                <h3>Search for available properties</h3>
+                <div class="search-inputs">
+                    <div class="form-group">
+                        <label for="location">Location</label>
+                        <input type="text" id="location" placeholder="e.g. Banana Island, Lagos">
+                    </div>
+                    <div class="form-group">
+                        <label for="property-type">Property Type</label>
+                        <select id="property-type">
+                            <option value="">Any</option>
+                            <option value="apartment">Apartment</option>
+                            <option value="duplex">Duplex</option>
+                            <option value="bungalow">Bungalow</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget">Budget</label>
+                        <input type="number" id="budget" placeholder="e.g. ₦100,000,000">
+                    </div>
+                    <button class="btn btn-primary search-now-btn">Search Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-row">
+        <div class="container">
+            <div class="stat-item">
+                <h3>1200 +</h3>
+                <p>Listed Properties</p>
+            </div>
+            <div class="stat-item">
+                <h3>4500 +</h3>
+                <p>Happy Customers</p>
+            </div>
+            <div class="stat-item">
+                <h3>100 +</h3>
+                <p>Awards</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="popular-homes">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Popular Homes</h2>
+                <a href="listings.html" class="explore-all">Explore All &rarr;</a>
+            </div>
+            <div class="property-grid">
+                <!-- Popular homes will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonial-section">
+        <div class="container">
+            <div class="testimonial-card">
+                <p class="quote">“Our business is built off of close relationships and we are glad that we are able to share our positive real estate experiences with our clients.”</p>
+                <p class="author">Dwayne</p>
+                <p class="title">Founder, Dwayne Real Estate</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Dwayne Real Estate</h3>
+                </div>
+                <div class="footer-socials">
+                    <a href="#"><img src="images/facebook.svg" alt="Facebook"></a>
+                    <a href="#"><img src="images/twitter.svg" alt="Twitter"></a>
+                    <a href="#"><img src="images/instagram.svg" alt="Instagram"></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Dwayne Real Estate. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/homepage.js"></script>
+</body>
+</html>
+
